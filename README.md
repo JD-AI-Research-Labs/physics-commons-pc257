@@ -1,6 +1,6 @@
 # PC-257 · Wann misst ein Ring topologische Ordnung zuverlässig?
 
-**Stand vom 2. Dezember 2026.** Teilergebnis für zwei Klassen zweidimensionaler Quantensysteme. Drei Python-Programme haben die angegebenen endlichen Beispiele mit exakter Arithmetik geprüft. Physics Commons sieht eine fachliche Begutachtung vor. Eine externe Bestätigung steht aus. [Offizieller Aufgabentext](https://openrsi.foundation/openrsi-physics/#commons/p/PC-257)
+**Ergebnis vom 2. Dezember 2026.** Teilergebnis für zwei Klassen zweidimensionaler Quantensysteme. Drei Python-Programme haben die angegebenen endlichen Beispiele mit exakter Arithmetik geprüft. Physics Commons führt [Beitrag #70](https://github.com/OpenRSI-Foundation/physics-commons/issues/70) am 23. Dezember 2026 mit dem Status **AI-checked**. Für einen abgegrenzten Teil der Aufgabe gibt es inzwischen eine Lean-Prüfung. Der Status bezieht sich auf die eingereichte Fassung. [Offizieller Aufgabentext](https://openrsi.foundation/openrsi-physics/#commons/p/PC-257)
 
 Die Levin–Wen-Methode zerlegt einen Ring in Teilgebiete und kombiniert vier Verschränkungsentropien. Die Kombination soll die topologische Ordnung des Materials messen. Bei manchen Zuständen erzeugt schon die Wahl der Schnittlinien einen zusätzlichen positiven Wert. Gesucht sind überprüfbare Bedingungen, unter denen dieser Zusatz verschwindet. Zielwert ist der natürliche Logarithmus der aus den Anregungen des Modells bestimmten Gesamtquantendimension.
 
